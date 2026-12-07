@@ -1,0 +1,5 @@
+lst = input().split()
+t = float(lst[0])
+n = int(lst[1])
+print(f"{t / n:.3f}")
+print(n * 2)
