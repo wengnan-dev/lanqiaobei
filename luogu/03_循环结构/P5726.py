@@ -1,0 +1,6 @@
+n = int(input())
+score = sorted(map(int, input().split()))
+score.pop(0)
+score.pop(-1)
+average_score = sum(score)/(n-2)
+print(f"{average_score:.2f}")
